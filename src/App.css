@@ -120,6 +120,88 @@ nav>h1{
 
 
 
+.vansContainer{
+  font-family: 'Inter';
+  background-color: #FFF7ED;
+  padding: 32px 24px;
+  min-height: 500px;
+}
+
+.vansContainer > h2{
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.vansList{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vanCard{
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  position: relative;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.favoriteBtn{
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #ccc;
+  line-height: 1;
+}
+
+.favoriteBtn.favorited{
+  color: #E17654;
+}
+
+.vanInfo{
+  flex: 1;
+}
+
+.vanInfo > h3{
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.vanPrice{
+  font-size: 18px;
+  font-weight: 700;
+  color: #161616;
+}
+
+.vanPrice > span{
+  font-weight: 400;
+  font-size: 14px;
+  color: #555;
+}
+
+.vanDescription{
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.vanType{
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 14px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
 footer{
   font-family: 'Inter';
   background-color: #252525;
