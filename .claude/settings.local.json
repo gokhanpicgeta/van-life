@@ -1,0 +1,25 @@
+{
+  "enabledMcpServers": {},
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/vishprasad/factory/worktrees/add-ability-to-favorite-stuff-9f57f39f/.factory/session-start-hook.sh"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/vishprasad/factory/worktrees/add-ability-to-favorite-stuff-9f57f39f/.factory/stop-hook.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
