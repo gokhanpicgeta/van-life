@@ -9,6 +9,7 @@ export default function About(){
                 <h1>#VANLIFE</h1>
                 <Link className="aboutLink" to="/about"><span>About</span></Link>
                 <Link className="vansLink" to="/vans"><span>Vans</span></Link>
+                <Link className="favoritesLink" to="/favorites"><span>Favorites</span></Link>
             </nav>
             <img className="aboutImage" src={about_image} />
             <div className="aboutBody">
