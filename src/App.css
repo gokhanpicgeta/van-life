@@ -130,3 +130,99 @@ footer{
   height: 90px;
   font-size: 14px;
 }
+
+.vansBody {
+  font-family: 'Inter';
+  background-color: #FFF7ED;
+  padding: 32px 40px;
+  min-height: 100vh;
+}
+
+.vansBody > h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.vansList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.vanCard {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.vanCardInfo {
+  padding: 20px;
+}
+
+.vanCardInfo > h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.vanPrice {
+  font-size: 18px;
+  font-weight: 600;
+  color: #FF8C38;
+  margin-bottom: 12px;
+}
+
+.vanPrice > span {
+  font-size: 22px;
+}
+
+.vanDescription {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.vanType {
+  display: inline-block;
+  padding: 4px 16px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+  text-transform: capitalize;
+}
+
+.vanType--simple {
+  background-color: #E17654;
+}
+
+.vanType--rugged {
+  background-color: #115E59;
+}
+
+.vanType--luxury {
+  background-color: #161616;
+}
+
+.backToTop {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #FF8C38;
+  color: white;
+  font-size: 28px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  line-height: 1;
+}
