@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 import './App.css'
 import Home from './components/Home'
 import About from './components/About'
+import Favorites from './components/Favorites'
 
 export default function App() {
 
@@ -12,6 +13,7 @@ export default function App() {
         <Routes>
             <Route path="/" element={<Home />}/>
             <Route path="/about" element={<About />}/>
+            <Route path="/favorites" element={<Favorites />}/>
         </Routes>
       </BrowserRouter>
     </>
