@@ -35,6 +35,13 @@ nav>h1{
   margin-top: 0.3rem;
 }
 
+.favoritesLink{
+  font-weight: 500;
+  text-decoration: none;
+  margin-left: 2rem;
+  margin-top: 0.3rem;
+}
+
 .homeBody{
   font-family: 'Inter';
   display: flex;
@@ -129,4 +136,37 @@ footer{
   align-items: center;
   height: 90px;
   font-size: 14px;
+}
+
+.favoritesBody{
+  background-color: #FFF7ED;
+  font-family: 'Inter';
+  padding: 26px 40px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.favoritesBody > h2{
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.favoritesBody > p{
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #666;
+}
+
+.favoritesBody > a > button{
+  font-family: 'Inter';
+  background-color: #FF8C38;
+  color: white;
+  border-radius: 5px;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
 }
