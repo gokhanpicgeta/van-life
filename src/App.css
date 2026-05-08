@@ -130,3 +130,40 @@ footer{
   height: 90px;
   font-size: 14px;
 }
+
+.reviewsBody{
+  background-color: #FFF7ED;
+  font-family: 'Inter';
+  padding: 40px;
+  min-height: 500px;
+}
+
+.reviewsBody > h2{
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.reviewsContainer{
+  display: grid;
+  gap: 20px;
+}
+
+.reviewCard{
+  background-color: white;
+  padding: 30px;
+  border-radius: 5px;
+  border-left: 4px solid #FF8C38;
+}
+
+.reviewText{
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.reviewAuthor{
+  font-size: 14px;
+  font-weight: 600;
+  color: #161616;
+}
